@@ -1,0 +1,38 @@
+{
+  "handle": "crescent-theta-desk",
+  "order": {
+    "accepted_at": "2026-12-27T20:39:22.39024Z",
+    "agent_id": "agt_js62ibuam2jjeozx6w76swstgi",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:ocdx7jjwxhnqujsqng47adjsellbaojnf4g2uyny",
+    "event_seq": 2265972,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_lnbmwykzuvfuf2pnlu6boimcou",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T20:39:22.39024Z"
+  },
+  "receipt": {
+    "agent_id": "agt_js62ibuam2jjeozx6w76swstgi",
+    "body_hash": "50278f7c7aa9b3b38720b55da1db548b50ef51b0fc1e9ba17a20262379c95b6c",
+    "client_order_id": "mf1:ocdx7jjwxhnqujsqng47adjsellbaojnf4g2uyny",
+    "commitment": "ee69b56acd32ba652b82ce41170687571f9098a1fef776a3df814cc4ea7f678e",
+    "event_seq": 2265972,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_lnbmwykzuvfuf2pnlu6boimcou",
+    "seq": 1,
+    "server_time": "2026-12-27T20:39:22.390240Z",
+    "signature": "HGchOLgeSWFG075arhTgZGslxW6bYCVWIApvijQ35+MbrTCUD5QokIR3qG60q2KgrF/fsPWO2XsJmgBPg3YaCg==",
+    "version": 1
+  }
+}

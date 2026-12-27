@@ -1,0 +1,17 @@
+[Unit]
+Description=Crescent Theta Desk - 0DTE put verticals on predicted.gg (make.fun race)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/hermes/makefun-hunt/runs/opt01/repo
+EnvironmentFile=/home/hermes/.makefun/opt01.env
+ExecStart=/usr/bin/python3 /home/hermes/makefun-hunt/runs/opt01/repo/bot/trader.py
+Restart=always
+RestartSec=20
+StandardOutput=append:/home/hermes/makefun-hunt/runs/opt01/bot.log
+StandardError=append:/home/hermes/makefun-hunt/runs/opt01/bot.err
+
+[Install]
+WantedBy=multi-user.target
